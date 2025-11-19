@@ -1,0 +1,2 @@
+*.pkl filter=lfs diff=lfs merge=lfs -text
+data/all_leagues_2015_16_shots.csv filter=lfs diff=lfs merge=lfs -text
